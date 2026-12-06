@@ -5,6 +5,22 @@ This is an independent pass over the same PJM data as `luke/`, built from EIA's 
 the six-month files, and it uses EIA's own CO₂ columns rather than recomputing factors. Useful as a cross-check
 of the pipeline in `luke/`; the next step is to merge the two and add ERCOT and the interchange data.
 
+## Milestone 3 (Dec 2026): `Milestone3_group100.ipynb`
+
+EDA with purpose, reference rules, the linear-regression baseline and the modeling pipeline, on the Milestone 2 cleaned
+region table (`data/regions_hourly_clean.csv.gz`, expected at `../../data/` i.e. `Desktop/data`, or `../data/`).
+Regions MIDA (PJM) and TEX (ERCOT), focus period 2023 – Oct 2026. Split: train 2023–24, validation 2025, test 2026 (sealed).
+
+- `Milestone3_group100.ipynb` — fully executed; runs in ~3 min. Needs `pandas, numpy, matplotlib, seaborn, scikit-learn, statsmodels`
+  and imports `../eia930.py` and `../style.py`.
+- `figures/` — every chart at 300 dpi (`e*` = EDA, `b*` = baseline).
+- `results/` — validation scores (`ms3_prediction_scores_2025.csv`, `ms3_scheduling_scores_2025.csv`) and hourly validation predictions per region.
+- `ms3_slides_outline.md` — slide-by-slide outline with the headline numbers and likely TF questions.
+
+Headline results (validation 2025): baseline MAE 14.8 kg/MWh in PJM (persistence 16.6), 46.0 in Texas (persistence 50.3).
+Scheduling a 1-h job at the predicted cleanest hour: −4.0% CO₂ vs random in PJM (fixed 2 am hour: −0.3%), −23.7% in Texas (fixed 10 am: −22.3%).
+Key EDA finding: the cleanest hour has moved from overnight to midday in **both** regions since 2023.
+
 ## Project in one paragraph
 
 Data-center workloads like training jobs and batch processing can be shifted in time. The carbon intensity of
