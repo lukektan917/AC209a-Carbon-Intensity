@@ -1,0 +1,3 @@
+Region,CV MAE choice,CV regret choice,Historical blend weight
+TEX,Decay 180d Ridge,Decay 365d + Seasonal,0.25
+MIDA,Seasonal Ridge,Decay 180d + Seasonal,1.0

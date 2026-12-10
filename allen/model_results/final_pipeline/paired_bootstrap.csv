@@ -1,0 +1,5 @@
+Region,Comparison,Days,Mean difference,CI lower,CI upper,Candidate better days,Reference better days,Same outcome days
+TEX,CV historical blend - Standard Ridge,180,0.19111111111111098,-0.6061111111111117,1.2422916666666672,21,13,146
+TEX,2-day + 7-day average - Standard Ridge,180,2.8455555555555554,-0.2967777777777778,6.25973611111111,34,40,106
+MIDA,CV historical blend - Standard Ridge,183,-1.6196721311475417,-2.7286065573770526,-0.6200546448087453,51,34,98
+MIDA,2-day + 7-day average - Standard Ridge,183,-1.6196721311475417,-2.7286065573770526,-0.6200546448087453,51,34,98
